@@ -1,0 +1,7 @@
+x=int(input("enter a integer ="))
+y=float(x)
+z=str(x)
+print(y)
+print(type(y))
+print(z)
+print(type(z))
